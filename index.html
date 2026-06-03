@@ -1,13 +1,234 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>trabalho-if</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação JavaScript - Guia Completo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        
+        #navbar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 260px;
+            height: 100%;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            overflow-y: auto;
+            border-right: 2px solid #3498db;
+        }
+
+        #navbar header {
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-align: center;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .nav-link {
+            display: block;
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 5px 0;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-link:hover {
+            background-color: #3498db;
+        }
+
+       
+        #main-doc {
+            margin-left: 280px;
+            padding: 30px 40px;
+            max-width: 1000px;
+        }
+
+        
+        .main-section {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .main-section header {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .main-section p {
+            margin-bottom: 15px;
+        }
+
+        
+        .main-section code {
+            display: block;
+            background-color: #f4f4f4;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            border-left: 3px solid #3498db;
+        }
+
+       
+        .main-section ul {
+            margin: 15px 0 10px 30px;
+        }
+
+        .main-section li {
+            margin: 8px 0;
+        }
+
+        
+        @media (max-width: 768px) {
+            #navbar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                max-height: 260px;
+                border-right: none;
+                border-bottom: 2px solid #3498db;
+            }
+            
+            .nav-link {
+                display: inline-block;
+                margin: 5px 5px;
+                padding: 6px 12px;
+                font-size: 0.9rem;
+            }
+            
+            #main-doc {
+                margin-left: 0;
+                padding: 20px;
+            }
+            
+            .main-section header {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <nav id="navbar">
+        <header>Documentação JavaScript</header>
+        <a class="nav-link" href="#Introducao_ao_JavaScript">Introdução ao JavaScript</a>
+        <a class="nav-link" href="#Variaveis_em_JavaScript">Variáveis em JavaScript</a>
+        <a class="nav-link" href="#Funcoes_em_JavaScript">Funções em JavaScript</a>
+        <a class="nav-link" href="#Lacos_de_Repeticao">Laços de Repetição</a>
+        <a class="nav-link" href="#Estruturas_Condicionais">Estruturas Condicionais</a>
+    </nav>
+
+   
+    <main id="main-doc">
+
+      
+        <section class="main-section" id="Introducao_ao_JavaScript">
+            <header>Introdução ao JavaScript</header>
+            <p>JavaScript é uma linguagem de programação de alto nível, interpretada e orientada a objetos.</p>
+            <p>Foi criada por Brendan Eich em 1995 e se tornou a linguagem padrão para desenvolvimento web.</p>
+            <p>Atualmente, JavaScript pode ser executado tanto no navegador quanto no servidor com Node.js.</p>
+            <p>É considerada uma das três tecnologias essenciais da web, junto com HTML e CSS.</p>
+            <code>console.log("Olá, mundo!");</code>
+            <code>let mensagem = "Aprendendo JavaScript";</code>
+            <ul>
+                <li>Linguagem interpretada</li>
+                <li>Tipagem dinâmica e fraca</li>
+                <li>Baseada em protótipos</li>
+            </ul>
+        </section>
+
+       
+        <section class="main-section" id="Variaveis_em_JavaScript">
+            <header>Variáveis em JavaScript</header>
+            <p>Em JavaScript, existem três formas de declarar variáveis: var, let e const.</p>
+            <p>O let tem escopo de bloco e pode ser reatribuído, mas não pode ser redeclarado no mesmo escopo.</p>
+            <p>O const também tem escopo de bloco, mas não pode ser reatribuído após sua declaração.</p>
+            <p>O var tem escopo de função e pode ser redeclarado, mas seu uso é desencorajado em código moderno.</p>
+            <code>let nome = "João Silva";</code>
+            <code>const PI = 3.14159;</code>
+            <ul>
+                <li>let - para valores que mudam</li>
+                <li>const - para valores fixos</li>
+                <li>var - uso descontinuado</li>
+            </ul>
+        </section>
+
+        
+        <section class="main-section" id="Funcoes_em_JavaScript">
+            <header>Funções em JavaScript</header>
+            <p>Funções são blocos de código reutilizáveis que executam uma tarefa específica.</p>
+            <p>Podem receber parâmetros e retornar valores para quem as chamou.</p>
+            <p>Arrow functions são uma sintaxe mais curta introduzida no ES6.</p>
+            <p>Funções ajudam a organizar o código e evitar repetições desnecessárias.</p>
+            <code>function saudacao(nome) { return "Olá " + nome; }</code>
+            <code>const soma = (a, b) => a + b;</code>
+            <ul>
+                <li>Function declaration</li>
+                <li>Function expression</li>
+                <li>Arrow functions</li>
+            </ul>
+        </section>
+
+       
+        <section class="main-section" id="Lacos_de_Repeticao">
+            <header>Laços de Repetição</header>
+            <p>Laços de repetição permitem executar um bloco de código várias vezes.</p>
+            <p>O for é usado quando sabemos quantas vezes queremos repetir a execução.</p>
+            <p>O while executa enquanto uma condição for verdadeira.</p>
+            <p>O do/while garante que o bloco execute pelo menos uma vez.</p>
+            <code>for (let i = 0; i < 5; i++) { console.log(i); }</code>
+            <code>while (contador < 10) { contador++; }</code>
+            <ul>
+                <li>for - repete um número específico de vezes</li>
+                <li>while - repete enquanto condição é verdadeira</li>
+                <li>do/while - executa pelo menos uma vez</li>
+                <li>for/in - itera sobre propriedades de objetos</li>
+                <li>for/of - itera sobre valores iteráveis</li>
+            </ul>
+        </section>
+
+        
+        <section class="main-section" id="Estruturas_Condicionais">
+            <header>Estruturas Condicionais</header>
+            <p>Estruturas condicionais permitem executar diferentes blocos de código baseados em condições.</p>
+            <p>O if/else testa uma condição e executa um bloco se for verdadeira, outro se for falsa.</p>
+            <p>O switch/case é útil quando temos múltiplas condições baseadas no mesmo valor.</p>
+            <p>O operador ternário oferece uma forma compacta de escrever condições simples.</p>
+            <code>if (idade >= 18) { console.log("Maior de idade"); }</code>
+            <code>let status = nota >= 7 ? "Aprovado" : "Reprovado";</code>
+            <ul>
+                <li>if/else para condições simples</li>
+                <li>switch/case para múltiplos casos</li>
+                <li>Operador ternário para atribuições</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- SCRIPT DE TESTE -->
+    <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
 </html>
